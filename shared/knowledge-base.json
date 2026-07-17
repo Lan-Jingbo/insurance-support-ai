@@ -1,0 +1,102 @@
+[
+  {
+    "id": "kb-deductible",
+    "question": "What is my deductible?",
+    "answer": "Your annual deductible is the amount you pay before your insurance starts covering eligible expenses. Refer to Section 3 of your policy document for your specific amount.",
+    "keywords": ["deductible", "annual deductible", "pay before insurance"],
+    "topic": "Policy costs",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-file-claim",
+    "question": "How do I file a claim?",
+    "answer": "Log in to the member portal, go to Claims > Submit New Claim, then upload your hospital bill and discharge summary. Keep the original documents until the claim is completed.",
+    "keywords": ["file claim", "submit claim", "claim documents", "hospital bill", "discharge summary"],
+    "topic": "Claims",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-physiotherapy",
+    "question": "Is physiotherapy covered?",
+    "answer": "Physiotherapy is covered for up to 20 sessions per policy year under the Wellness add-on plan. Check your policy schedule to confirm that your plan includes this add-on.",
+    "keywords": ["physiotherapy", "physical therapy", "wellness add-on", "20 sessions"],
+    "topic": "Benefits and coverage",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-cashless-hospitalisation",
+    "question": "What is the cashless hospitalisation process?",
+    "answer": "Present your insurance card at a participating network hospital. The hospital will contact us to request pre-authorisation. Coverage remains subject to your policy terms and the approved treatment.",
+    "keywords": ["cashless hospitalisation", "cashless hospitalization", "network hospital", "pre-authorisation", "insurance card"],
+    "topic": "Hospital admission",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-emergency-admission",
+    "question": "What should I do for an emergency hospital admission?",
+    "answer": "Seek emergency treatment first. Ask a family member to notify our 24-hour assistance line as soon as practical, and keep the admission note, itemised bill and discharge summary for your claim.",
+    "keywords": ["emergency admission", "emergency hospital", "a&e", "accident and emergency"],
+    "topic": "Hospital admission",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-pre-authorisation",
+    "question": "How do I request pre-authorisation?",
+    "answer": "Ask your specialist or hospital to submit the treatment plan, diagnosis and estimated charges through the provider portal at least five working days before a planned admission.",
+    "keywords": ["pre-authorisation", "preauthorization", "planned admission", "treatment approval"],
+    "topic": "Hospital admission",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-claim-status",
+    "question": "How can I check my claim status?",
+    "answer": "Open the member portal and select Claims > Claim History. Each claim shows its current stage, any outstanding document request and the expected next update.",
+    "keywords": ["claim status", "track claim", "claim history", "outstanding documents"],
+    "topic": "Claims",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-premium-payment",
+    "question": "How do I update my premium payment method?",
+    "answer": "In the member portal, go to Profile > Billing and select Update payment method. Changes submitted before the next billing date will apply to the upcoming premium payment.",
+    "keywords": ["premium payment", "billing", "payment method", "credit card", "giro"],
+    "topic": "Payments",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-network-provider",
+    "question": "How do I find a network hospital or specialist?",
+    "answer": "Use the Provider Finder in the member portal and filter by location, specialty and appointment type. Confirm network participation with the provider before receiving non-emergency treatment.",
+    "keywords": ["network hospital", "network specialist", "provider finder", "panel doctor", "panel hospital"],
+    "topic": "Provider network",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "kb-policy-documents",
+    "question": "Where can I download my policy documents?",
+    "answer": "Sign in to the member portal and choose Documents > Policy documents. You can download your policy schedule, wording, endorsements and annual statements as PDF files.",
+    "keywords": ["policy document", "policy schedule", "download policy", "annual statement", "endorsement"],
+    "topic": "Policy documents",
+    "provenance": "seed",
+    "createdAt": "2026-07-17T00:00:00.000Z",
+    "updatedAt": "2026-07-17T00:00:00.000Z"
+  }
+]
